@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*
+*.env
+
+# Gradio
+gradio_cached_examples/
+flagged/
+
+# Milvus data (if local)
+milvus_data/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Output files (large files, can be regenerated)
+output/
+dots_ocr/output/
+
+# Images (if too large, can be excluded)
+# *.png
+# *.jpg
+# *.jpeg
+
+# Test files
+test_*.py
+*_test.py
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files (if large)
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Data files
+*.csv
+*.json
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
